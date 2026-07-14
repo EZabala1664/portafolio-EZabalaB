@@ -1,50 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portafolio</title>
+  <title>Elias Zabala | Portafolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
     <header>
       <nav class="navegacion">  
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>   
+        <div class="logo texto-dorado-brillante">EZ</div>
+        
+        <div class="enlaces">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#certificaciones">Certificaciones</a>
+          <a href="ruta-a-tu-cv.pdf" target="_blank" class="enlace-cv">CV</a>
+        </div>
+
+        <button class="btn-idioma">ES | EN</button>
       </nav>
     </header>
 
     <main>
-      <section id="sobre-mi">
-        <h1 >Elias E. Zabala Bonilla </h1>
-        <h2 >Desarrollador Fullstack</h2>
-
+      <section id="sobre-mi" class="seccion-hero">
         <div class="contenedor-perfil">
-          <img src="img/Imagen Elias Chaca White.jpeg" alt="Imagen de Elias">
-          <p class="text">Soy Elias Zabala, un desarrollador de software fullstack que le gusta cada vez mas explorar este mundo de la tecnologia, tambien parte de lo que me gusta es practicar para hacer buenas paginas en un futuro y crear buenos proyectos. Seguimos Aprendiendo dia a dia y aqui estamos logrando un paso mas, mi propio portafolio.
-  Aqui podras ver mis proyectos, tecnologias que uso y certificados, espero que puedas disfrutar de esta pagina.
-  </p>
+          <div class="bloque-texto">
+            <h1>Elias E. Zabala Bonilla</h1>
+            <h2>Desarrollador Fullstack</h2>
+            <p class="text">
+              Soy un desarrollador de software Fullstack apasionado por explorar el mundo de la tecnología y construir soluciones web robustas. Mi enfoque está en la creación de interfaces limpias, código eficiente y el aprendizaje continuo día a día. Bienvenido a mi espacio.
+            </p>
+          </div>
+          <div class="bloque-imagen">
+            <img src="img/Imagen Elias Chaca White.jpeg" alt="Imagen de Elias">
+          </div>
         </div>
       </section>
 
-      <section id="proyectos">
+      <section id="proyectos" class="seccion-proyectos">
         <h2 class="subtitulo">Mis Proyectos</h2>
 
         <div class="contenedor-proyectos">
           <article class="proyecto-card">
-            <h3>Proyecto en camino...</h3>
-            <p>Aquí irá un proyecto vacanisimo o eso espero XD.</p>
+            <h3>Proyecto en desarrollo</h3>
+            <p>Una aplicación web moderna enfocada en optimizar la experiencia de usuario y arquitectura limpia.</p>
             <div class="tags">
               <span>HTML</span>
-              <SPan>css</SPan>
+              <span>CSS</span>
             </div>
             <a href="#" class="btn">Ver Código</a>
           </article>
 
           <article class="proyecto-card">
-            <h3>Pronto</h3>
-            <p>Un proyecto interactivo usando React</p>
+            <h3>Próximamente</h3>
+            <p>Un proyecto interactivo e intuitivo desarrollado bajo el ecosistema de React.</p>
             <div class="tags">
               <span>React</span>
               <span>CSS</span>
@@ -54,16 +66,20 @@
         </div>
       </section>
 
-      <section id="contacto">
-        <div class="contenedor-contactos">
-          <a href="https://github.com/EZabala1664" rel=" noopener noreferrer nofollow">Mi GitHub</a>
-          <a href="https://www.linkedin.com/in/elias-e-zabala-bonilla-202a61173/">LinKedin</a>
+      <section id="contacto" class="seccion-contacto">
+        <div class="tarjeta-contacto">
+          <h3>¿Conectamos?</h3>
+          <p>Estoy abierto a nuevas oportunidades y proyectos colaborativos.</p>
+          <div class="contenedor-contactos">
+            <a href="https://github.com/EZabala1664" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/elias-e-zabala-bonilla-202a61173/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>© 2025 Elias Zabala - Hecho con esfuerzo y código </p>
+      <p>© 2026 Elias Zabala — Hecho con esfuerzo y código limpio.</p>
     </footer>
 </body>
 </html>
