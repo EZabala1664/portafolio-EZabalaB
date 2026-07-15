@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Elias Zabala | Portafolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,6 +19,7 @@
           <a href="#proyectos">Proyectos</a>
           <a href="#certificaciones">Certificaciones</a>
           <a href="ruta-a-tu-cv.pdf" target="_blank" class="enlace-cv">CV</a>
+          <a href="#contacto">Contacto</a>
         </div>
 
         <button class="btn-idioma">ES | EN</button>
@@ -39,6 +41,30 @@
           </div>
         </div>
       </section>
+
+      <section id="experiencia" class="seccion-experiencia">
+  <div class="contenedor-experiencia">
+    <h2 class="subtitulo">Experiencia Profesional</h2>
+    
+    <div class="experiencia-item">
+      <div class="experiencia-encabezado">
+        <h3>Pasante de Tecnología / Desarrollo</h3>
+        <span class="empresa">Banco Popular Dominicano</span>
+        <span class="fecha">Ene 2026 - Presente</span>
+      </div>
+      <p class="descripcion-puesto">
+        Colaboré en el desarrollo y mantenimiento de aplicaciones internas, optimizando procesos clave y trabajando bajo metodologías ágiles.
+      </p>
+      <ul class="logros-lista">
+        <li>Participé en el diseño e implementación de componentes de interfaz usando HTML, CSS y JavaScript.</li>
+        <li>Apoyé en la optimización de consultas y flujo de datos para mejorar el rendimiento de la plataforma.</li>
+        <li>Colaboré estrechamente con el equipo de QA para identificar y resolver bugs en pre-producción.</li>
+      </ul>
+    </div>
+    
+    <!-- Puedes duplicar el bloque 'experiencia-item' si tienes más experiencias en el futuro -->
+  </div>
+</section>
 
       <section id="proyectos" class="seccion-proyectos">
         <h2 class="subtitulo">Mis Proyectos</h2>
@@ -66,20 +92,75 @@
         </div>
       </section>
 
+      <section id="certificaciones" class="seccion-certificaciones">
+  <h2 class="subtitulo">Certificaciones</h2>
+  <div class="contenedor-certificaciones">
+    
+    <!-- Certificación 1 -->
+    <div class="certificacion-card">
+      <div class="certificacion-icono">📜</div> <!-- O puedes usar un logo de la academia -->
+      <div class="certificacion-info">
+        <h3>Cisco Lenguaje C++</h3>
+        <span class="emisor">Cisco Networking Academy</span>
+      </div>
+      <a href="/Recursos/certificado_cisco_programacion.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert">Ver Credencial</a>
+    </div>
+
+    <!-- Certificación 2 -->
+    <div class="certificacion-card">
+      <div class="certificacion-icono">📜</div>
+      <div class="certificacion-info">
+        <h3>Enterprise Full Stack</h3>
+        <span class="emisor">dev Senior Code</span>
+      </div>
+      <a href="/Recursos/Certificado Full Stack devSenior Code.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert">Ver Credencial</a>
+    </div>
+
+  </div>
+</section>
+
       <section id="contacto" class="seccion-contacto">
-        <div class="tarjeta-contacto">
-          <h3>¿Conectamos?</h3>
-          <p>Estoy abierto a nuevas oportunidades y proyectos colaborativos.</p>
-          <div class="contenedor-contactos">
-            <a href="https://github.com/EZabala1664" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/elias-e-zabala-bonilla-202a61173/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </div>
-        </div>
-      </section>
+  <div class="tarjeta-contacto">
+    <h3>¡Hablemos!</h3>
+    <p>Estoy abierto a nuevas oportunidades y proyectos colaborativos.</p>
+    <div class="contenedor-contactos">
+      <!-- Icono de GitHub -->
+      <a href="https://github.com/EZabala1664" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icono-social">
+        <i class="fab fa-github"></i>
+      </a>
+      <!-- Icono de LinkedIn -->
+      <a href="https://www.linkedin.com/in/elias-e-zabala-bonilla-202a61173/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icono-social">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <!-- Icono de Correo (Opcional por si quieres que te escriban directo) -->
+      <a href="mailto:eliase.zabala1602@gmail.com" aria-label="Email" class="icono-social">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </div>
+</section>
     </main>
 
     <footer>
-      <p>© 2026 Elias Zabala — Hecho con esfuerzo y código limpio.</p>
-    </footer>
+  <div class="footer-contenido">
+    <div class="footer-marca">
+      <span class="logo-footer texto-dorado-brillante">EZ</span>
+      <p>Creando experiencias digitales eficientes y código con propósito.</p>
+    </div>
+    
+    <div class="footer-enlaces">
+      <h4>Navegación</h4>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+    </div>
+  </div>
+  
+  <hr class="footer-separador">
+  
+  <div class="footer-copy">
+    <p>© 2026 Elias Zabala. Hecho con esfuerzo y dedicación.</p>
+  </div>
+</footer>
 </body>
 </html>

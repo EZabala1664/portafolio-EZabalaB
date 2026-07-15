@@ -1,5 +1,5 @@
 /* ==========================================================================
-   1. RESET & ESTILOS GLOBALES
+    1. RESET & ESTILOS GLOBALES
    ========================================================================== */
 * {
     margin: 0;
@@ -13,24 +13,30 @@ body {
     color: #e5e5e7; /* Texto blanco roto */
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
-    padding-top: 100px; /* Espacio para que el navbar fijo no tape el contenido */
+    padding-top: 100px; 
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4 {
     font-weight: 600;
     letter-spacing: -0.5px;
     color: #ffffff;
 }
 
+.subtitulo {
+    font-size: 32px;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
 /* ==========================================================================
-   2. NAVBAR Y BOTONES (Menú de Navegación)
+    2. NAVBAR Y BOTONES
    ========================================================================== */
 header {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    background-color: rgba(15, 16, 19, 0.85); /* Efecto cristal */
+    background-color: rgba(15, 16, 19, 0.85);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     z-index: 1000;
@@ -45,7 +51,7 @@ header {
     align-items: center;
 }
 
-.logo {
+.logo, .logo-footer {
     font-weight: 800;
     font-size: 24px;
     letter-spacing: 2px;
@@ -75,7 +81,7 @@ header {
 }
 
 /* ==========================================================================
-   3. EFECTOS ESPECIALES (Dorado Iluminado)
+    3. EFECTOS ESPECIALES (Dorado Iluminado)
    ========================================================================== */
 .texto-dorado-brillante {
     color: #ffd700;
@@ -105,7 +111,7 @@ header {
 }
 
 /* ==========================================================================
-   4. SECCIÓN HERO (Sobre Mí)
+    4. SECCIÓN HERO (Sobre Mí)
    ========================================================================== */
 .seccion-hero {
     max-width: 1200px;
@@ -120,9 +126,7 @@ header {
     gap: 60px;
 }
 
-.bloque-texto {
-    flex: 1;
-}
+.bloque-texto { flex: 1; }
 
 .bloque-texto h1 {
     font-size: 48px;
@@ -155,24 +159,105 @@ header {
     max-width: 320px;
     height: auto;
     border-radius: 12px;
-    filter: grayscale(20%); /* Tono elegante */
+    filter: grayscale(20%);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 /* ==========================================================================
-   5. SECCIÓN PROYECTOS
+    5. SECCIÓN EXPERIENCIA (Línea de tiempo)
    ========================================================================== */
-.seccion-proyectos {
+.seccion-experiencia {
     max-width: 1200px;
     margin: 100px auto;
     padding: 40px;
 }
 
-.subtitulo {
-    font-size: 32px;
-    margin-bottom: 40px;
-    text-align: left;
+.contenedor-experiencia {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.experiencia-item {
+    border-left: 2px solid rgba(255, 215, 0, 0.3);
+    padding-left: 30px;
+    position: relative;
+    transition: border-color 0.3s ease;
+}
+
+.experiencia-item:hover {
+    border-color: #ffd700;
+}
+
+/* El punto de la línea de tiempo */
+.experiencia-item::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 0;
+    width: 12px;
+    height: 12px;
+    background-color: #0f1013;
+    border: 2px solid #ffd700;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+.experiencia-encabezado {
+    margin-bottom: 15px;
+}
+
+.experiencia-encabezado h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.experiencia-encabezado .empresa {
+    color: #ffd700;
+    font-weight: 500;
+    font-size: 16px;
+    margin-right: 15px;
+}
+
+.experiencia-encabezado .fecha {
+    color: #a0a0a5;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.descripcion-puesto {
+    color: #e5e5e7;
+    margin-bottom: 15px;
+}
+
+.logros-lista {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.logros-lista li {
+    color: #a0a0a5;
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+    font-size: 15px;
+}
+
+.logros-lista li::before {
+    content: '▹'; /* Flecha minimalista */
+    color: #ffd700;
+    position: absolute;
+    left: 0;
+}
+
+/* ==========================================================================
+    6. SECCIÓN PROYECTOS
+   ========================================================================== */
+.seccion-proyectos {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 40px;
 }
 
 .contenedor-proyectos {
@@ -197,6 +282,7 @@ header {
 .proyecto-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    border-color: rgba(255, 215, 0, 0.2);
 }
 
 .proyecto-card h3 {
@@ -208,12 +294,9 @@ header {
     color: #a0a0a5;
     font-size: 15px;
     margin-bottom: 25px;
-    text-align: left;
 }
 
-.tags {
-    margin-bottom: 20px;
-}
+.tags { margin-bottom: 20px; }
 
 .tags span {
     background-color: rgba(255, 215, 0, 0.1);
@@ -240,11 +323,78 @@ header {
 
 .btn:hover {
     background-color: #ffd700;
-    color: #0f1013;
 }
 
 /* ==========================================================================
-   6. CONTACTO Y FOOTER
+    7. SECCIÓN CERTIFICACIONES
+   ========================================================================== */
+.seccion-certificaciones {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 40px;
+}
+
+.contenedor-certificaciones {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.certificacion-card {
+    background-color: #16171b;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 320px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+
+.certificacion-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 215, 0, 0.4);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.certificacion-icono {
+    font-size: 32px;
+}
+
+.certificacion-info {
+    flex: 1;
+}
+
+.certificacion-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.certificacion-info .emisor {
+    color: #a0a0a5;
+    font-size: 13px;
+}
+
+.btn-cert {
+    color: #ffd700;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #ffd700;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.btn-cert:hover {
+    background-color: rgba(255, 215, 0, 0.1);
+}
+
+/* ==========================================================================
+    8. CONTACTO
    ========================================================================== */
 .seccion-contacto {
     max-width: 1200px;
@@ -273,36 +423,79 @@ header {
 .contenedor-contactos {
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 30px;
 }
 
-.contenedor-contactos a {
+.icono-social {
     color: #ffffff;
+    font-size: 32px;
     text-decoration: none;
-    font-size: 16px;
-    font-weight: 500;
-    padding: 12px 30px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 8px;
     transition: all 0.3s ease;
 }
 
-.contenedor-contactos a:hover {
-    border-color: #ffd700;
+.icono-social:hover {
     color: #ffd700;
-    background-color: rgba(255, 215, 0, 0.05);
-}
-
-footer {
-    padding: 40px;
-    text-align: center;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    color: #66666a;
-    font-size: 14px;
+    transform: scale(1.15) translateY(-5px);
+    text-shadow: 0 10px 15px rgba(255, 215, 0, 0.4);
 }
 
 /* ==========================================================================
-   7. DISEÑO RESPONSIVE (Móviles y Tablets)
+    9. FOOTER
+   ========================================================================== */
+footer {
+    background-color: #0b0c0e;
+    padding: 60px 40px 20px;
+}
+
+.footer-contenido {
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-marca p {
+    color: #a0a0a5;
+    margin-top: 15px;
+    max-width: 300px;
+    font-size: 14px;
+}
+
+.footer-enlaces h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.footer-enlaces a {
+    display: block;
+    color: #a0a0a5;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-enlaces a:hover {
+    color: #ffd700;
+}
+
+.footer-separador {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    max-width: 1200px;
+    margin: 0 auto 20px;
+}
+
+.footer-copy {
+    text-align: center;
+    color: #66666a;
+    font-size: 13px;
+}
+
+/* ==========================================================================
+    10. DISEÑO RESPONSIVE (Móviles y Tablets)
    ========================================================================== */
 @media (max-width: 850px) {
     .navegacion {
@@ -317,13 +510,8 @@ footer {
         gap: 15px;
     }
 
-    .enlaces a {
-        margin-left: 0;
-    }
-    
-    .btn-idioma {
-        margin-left: 0;
-    }
+    .enlaces a { margin-left: 0; }
+    .btn-idioma { margin-left: 0; }
 
     .contenedor-perfil {
         flex-direction: column-reverse;
@@ -339,7 +527,16 @@ footer {
         padding-top: 20px;
     }
     
-    .bloque-texto h1 {
-        font-size: 36px;
+    .bloque-texto h1 { font-size: 36px; }
+
+    .certificacion-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-contenido {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
     }
 }
